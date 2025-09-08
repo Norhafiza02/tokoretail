@@ -1,0 +1,50 @@
+body{
+    background-color: #A8A566;
+}
+
+/* img{
+    margin-top: 80px;
+} */
+
+.icon{
+    margin-top: 30px;
+}
+
+.persediaan1{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.persediaan2{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.persediaan3{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.persediaan4{
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.logo{
+    margin-top: 80px;
+}
+
+.notification{
+    background: red;
+    color: white;
+    padding: 20px;
+  }
+   
+  .fa-exclamation-triangle{
+    color:red;
+  }
